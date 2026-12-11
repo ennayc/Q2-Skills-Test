@@ -1,0 +1,42 @@
+footer {
+     text-align: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-color: #144b67;
+    color: white;
+    margin: px;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h6 {
+    font-family: 'Times New Roman', Times, serif;
+}
+
+b {
+    color: #ffffff;
+}
+
+p {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    color: #ffffff;
+}
+
+body {
+    background-image: url(https://images.squarespace-cdn.com/content/v1/664c7ae50eea9c731b37e817/affba656-d015-4b96-a8ba-3ef5bbbc2c39/OBMC+MONTESSORI+GH+-+AY+2026+FA.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+button {
+    align-self: center;
+}
